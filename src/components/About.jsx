@@ -30,7 +30,7 @@ export function About() {
                 grooming.
               </p>
               <p className="mt-4 text-xs font-medium uppercase tracking-[0.2em] text-[#7E7164]">
-                Editable Biography &amp; Philosophy
+                Biography &amp; Philosophy
               </p>
             </div>
           </Reveal>
