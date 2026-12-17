@@ -153,7 +153,7 @@ export const portfolioData = {
     subheading:
       'For professional inquiries, collaborations, or portfolio correspondence.',
     intro:
-      'Please use the editable contact details below for direct professional correspondence. Placeholder fields are ready to be replaced with verified details.',
+      'Whether you\'re looking to explore beauty and skincare services, discuss a professional opportunity, collaborate, or connect about career possibilities, I\'d be delighted to hear from you. Let\'s start a conversation and explore how we can connect.',
     details: [
       {
         label: 'Email',
